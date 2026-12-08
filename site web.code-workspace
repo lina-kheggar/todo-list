@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "../site web"
+		},
+		{
+			"path": "../javascript"
+		},
+		{
+			"path": "../backend"
+		},
+		{
+			"path": "../reco films"
+		},
+		{
+			"path": "../backend1"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "javascript"
+	}
+}
